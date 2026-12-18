@@ -1,8 +1,8 @@
 workflows:
-  - name: build-and-publish
+  - name: cd
     step_customizations:
       - action: REPLACE
-        job: build-and-publish
+        job: create-github-release
         step_id: publish-release-to-github
         content:
           - name: Dummy Publish Release to GitHub
